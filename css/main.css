@@ -1,3 +1,9 @@
 .navbar-brand{
     font-family: 'SamsungOne', arial, sans-serif;
 }
+.navbar{
+    height: 100px;
+}
+.container-fluid{
+    display: flex;
+}
