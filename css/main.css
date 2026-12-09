@@ -1,9 +1,30 @@
-.navbar-brand{
-    font-family: 'SamsungOne', arial, sans-serif;
+body {
+     font-family: 'SamsungOne', arial, sans-serif;
 }
 .navbar{
     height: 100px;
 }
-.container-fluid{
-    display: flex;
+.t2:hover{
+    background-color: black;
+    color: white;
 }
+.imgbar {
+        position: relative;
+      .swiper {
+        width: 100%;
+        height: 100%;
+      }
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }

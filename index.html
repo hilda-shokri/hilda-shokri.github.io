@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
     <link rel="stylesheet" href="node_modules/swiper/swiper-bundle.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
+
     <link rel="stylesheet" href="css/main.css">
     <link rel="icon" href="images/download.png">
 </head>
@@ -15,7 +17,7 @@
 <body>
     <!-- navbar -->
     <div class="navbar1">
-        <nav class="navbar navbar-expand-lg fixed-top bg-light w-100  ">
+        <nav class="navbar navbar-expand-lg fixed-top bg-light w-100 opacity-75 ">
             <div class="container-fluid">
                 <a class="navbar-brand fw-semibold " href="https://www.samsung.com/us/">SAMSUNG</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -71,72 +73,107 @@
         </nav>
     </div>
     <!-- big image 1 -->
-    <div class="slide1 m-sm-5 m-1 position-relative ">
-        <img class="w-100 d-sm-block d-none " src="images/26_holiday_f01_hd08_hero_kv_pc_1920x1080_notxt_v2 (1).webp"
-            alt="">
-        <img class="w-100 d-sm-none d-block" src="images/26_holiday_f01_hd08_hero_kv_mo_720x1248_notxt_v2.webp" alt="">
-        
-      
-    </div>
+            <div class="slide1  m-sm-5 m-1  position-relative  ">
+                <img class="w-100 d-sm-block d-none "
+                    src="images/26_holiday_f01_hd08_hero_kv_pc_1920x1080_notxt_v2 (1).webp" alt="">
+                <img class="w-100 d-sm-none d-block" src="images/26_holiday_f01_hd08_hero_kv_mo_720x1248_notxt_v2.webp"
+                    alt="">
+            </div>
     <!-- big image 2 -->
     <div class="slide2 m-sm-5 m-1  position-relative">
         <img class="w-100  d-sm-block d-none" src="images/26_holiday_f04_co76_feature_kv_da_pc_1440x810_notxt_v2.webp"
             alt="">
         <img class="w-100 d-sm-none d-block" src="images/26_holiday_f01_hd08_hero_kv_mo_720x1248_notxt_v2.webp" alt="">
-        <div class=" position-absolute  mx-sm-5 justify-content-center  top-50 ">
-            <h1 class="fw-bold ">
-            Give more
-            <br>
-            than a gift
-        </h1>
-        <p class="fw-bold">
-            More moments to capture.
-            <br>
-            More memories to share.
-        </p>
-          <div class=" ">
-            <a class="t1 px-1 text-black text-decoration-none border-bottom border-black border-1  " href="#">Buy Z Fold8</a>
-            <a class="t2 border border-1 rounded-5 border-black text-decoration-none px-1 p-sm-1 " href="#">Buy S26
-                Ultra</a>
-        </div>
+        <div class=" position-absolute  mx-sm-5 p-5 justify-content-center fixed-top   top-50  translate-middle-y">
+            <h1 class="fw-bold display-3 ">
+                Give more
+                <br>
+                than a gift
+            </h1>
+            <p class="fs-4">
+                More moments to capture.
+                <br>
+                More memories to share.
+            </p>
+            <div class=" ">
+                <a class="t1 px-1 text-black text-decoration-none border-bottom border-black border-1 " href="#">Buy Z
+                    Fold8</a>
+                <a class="t2 border border-1 rounded-5 border-black text-decoration-none  mx-sm-2 m-2 px-2 p-sm-2 " href="#">Buy S26
+                    Ultra</a>
+            </div>
         </div>
     </div>
-    <!-- navar1 img -->
-    <div class="container-fluid py-3">
-        <div class="row m-3">
-            <!-- img1 -->
-            <div class="col-3 col-sm-1"></div>
-            <div class="cart border-0 rounded-0  text-center p-3"></div>
-            <h6 class="fw-bold ">Galaxy Z Fold8</h6>
-            <img class="w-100" src="images/Fold8_SOCM-159942_SCOM_HPWebTile_560x560.webp" alt="">
+     <!-- navar1 img -->
+<div class="imgbar px-3 px-sm-5 position-relative">
+     <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+               <img class="w-100" src="images/Fold8_SOCM-159942_SCOM_HPWebTile_560x560.webp" alt="">
+               <div class=" position-absolute  mx-sm-5 mx-5 justify-content-center p-sm-5 p-5 top-0">
+                   <h6 class="fw-bold ">Galaxy Z Fold8</h6>
+               </div>
+               
         </div>
-        <div class="row m-3">
-            <!-- img2 -->
-            <div class="col-3 col-sm-1"></div>
-            <div class="cart border-0 rounded-0 text-center p-3"></div>
-            <h6 class="fw-bold ">Galaxy Z Flip8</h6>
+        <div class="swiper-slide">
             <img class="w-100" src="images/Flip8_SOCM-159942_SCOM_HPWebTile_560x5601.webp" alt="">
+            <div class=" position-absolute  mx-sm-5 mx-5 justify-content-center p-sm-5 p-5 top-0">
+                  <h6 class="fw-bold ">Galaxy Z Flip8</h6>
+               </div>
         </div>
-        <div class="row m-3">
-            <!-- img3 -->
-            <div class="col-3 col-sm-1"></div>
-            <div class="cart border-0 rounded-0  text-center p-3"></div>
-            <h6 class="fw-bold ">Galaxy Tab S12 Ultra</h6>
-            <img class="w-100"
-                src="images/26_holiday_f02_co73_feature_cards_02_mx_tab_s12_ultra_pc_mo_560x560_notxt.webp" alt="">
+        <div class="swiper-slide">
+           <img class="" src="images/26_holiday_f02_co73_feature_cards_02_mx_tab_s12_ultra_pc_mo_560x560_notxt.webp" alt="">
+           <div class=" position-absolute  mx-sm-4 mx-3 justify-content-center p-sm-5 p-5 top-0">
+                  <h6 class="fw-bold  ">Galaxy Tab S12 Ultra</h6>
+               </div>
         </div>
-        <div class="row m-3">
-            <!-- img4 -->
-            <div class="col-3 col-sm-1"></div>
-            <div class="cart border-0 rounded-0  text-center p-3"></div>
-            <h6 class="fw-bold ">Galaxy Watch Ultra2</h6>
+        <div class="swiper-slide">
             <img class="w-100"
                 src="images/26_holiday_f02_co73_feature_cards_03_mx_galaxy_watch_ultra2_pc_mo_560x560_notxt.webp"
                 alt="">
+                <div class=" position-absolute  mx-sm-4 mx-3 justify-content-center p-sm-5 p-5 top-0">
+                   <h6 class="fw-bold ">Galaxy Watch Ultra2</h6>
+               </div>
+                
         </div>
+     
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+</div>
+       <!-- Swiper JS navar1 img -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper navar1 img -->
+    <script>
+      var swiper = new Swiper('.mySwiper', {
+        slidesPerView: 1,
+        spaceBetween: 10,
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        breakpoints: {
+          576: {
+            slidesPerView: 4,
+            spaceBetween: 20,
+          },
+        //   768: {
+        //     slidesPerView: 4,
+        //     spaceBetween: 40,
+        //   },
+        //   1024: {
+        //     slidesPerView: 5,
+        //     spaceBetween: 50,
+        //   },
+        },
+      });
+    </script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"spa":2}' crossorigin="anonymous"></script>
+
     </div>
     <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
-    <script></script>
+  
 </body>
 
 </html>
