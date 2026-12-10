@@ -4,9 +4,11 @@ body {
 .navbar{
     height: 100px;
 }
+/* imgbar */
 .t2:hover{
     background-color: black;
     color: white;
+    transition: all 500ms ease 0s;
 }
 .imgbar {
         position: relative;
@@ -28,3 +30,28 @@ body {
         height: 100%;
         object-fit: cover;
       }
+    }
+.imghover{
+    overflow: hidden;
+    position: relative;
+}
+.imghover img{
+    transition: all 600ms ease 0s;
+}
+.imghover:hover img{
+    transform: scale(1.1);
+}      
+
+.buy{
+width: 80px;
+ opacity: 0;
+ transform: translate(-50% , -100px);
+ transition: all 600ms ease 0s;
+ z-index: 2;
+ 
+ 
+}
+.imghover:hover .buy{
+    opacity: 1;
+    transform:translate(-50% , -25px) !important;
+}
