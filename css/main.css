@@ -55,3 +55,38 @@ width: 80px;
     opacity: 1;
     transform:translate(-50% , -25px) !important;
 }
+
+.soli{
+        height: 100%;
+      }
+      .swiper {
+        width: 100%;
+        height: 450px;
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        display:block;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        align-items: center;
+      }
+ /* Recommended for you & Explore the Stories */
+.box{
+  background-color:  rgb(247, 247, 247);
+}
+
+.box img{
+    transition: all 600ms ease 0s;
+}
+.box:hover img{
+    transform: scale(1.05);
+}
+.graybox{
+   background-color:  rgb(247, 247, 247);
+}
