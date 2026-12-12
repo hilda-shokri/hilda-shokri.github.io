@@ -7,7 +7,7 @@ body {
 /* imgbar */
 .t2:hover{
     background-color: black;
-    color: white;
+    color: white !important;
     transition: all 500ms ease 0s;
 }
 .imgbar {
@@ -87,6 +87,24 @@ width: 80px;
 .box:hover img{
     transform: scale(1.05);
 }
+/* gray paragraf */
 .graybox{
    background-color:  rgb(247, 247, 247);
+    font-size: 12px;
+}
+/* graylist */
+.graylist>div>ul>li:hover{
+ text-decoration: underline;
+ color: blue ;
+ transition: all 300ms ease 0s;
+}
+/* End navbar */
+.pend{
+   font-size: 10px;
+}
+.navarend{
+  font-size: 10px;
+}
+.stay{
+  font-size: 10px;
 }
