@@ -1,10 +1,11 @@
 body {
      font-family: 'SamsungOne', arial, sans-serif;
 }
+/* Samsung nav */
 .navbar{
     height: 100px;
 }
-/* imgbar */
+/* imgbar big img */
 .t2:hover{
     background-color: black;
     color: white !important;
@@ -92,11 +93,17 @@ width: 80px;
    background-color:  rgb(247, 247, 247);
     font-size: 12px;
 }
-/* graylist */
+/* 5list sm & bootstrap */
 .graylist>div>ul>li:hover{
  text-decoration: underline;
  color: blue ;
  transition: all 300ms ease 0s;
+}
+.accordion-body>ul{
+  font-size: 10px;
+}
+.graylist>div>ul>li{
+    font-size: 10px;
 }
 /* End navbar */
 .pend{
