@@ -1,117 +1,188 @@
 body {
-     font-family: 'SamsungOne', arial, sans-serif;
-}
-/* Samsung nav */
-.navbar{
-    height: 100px;
+  font-family: "SamsungOne", arial, sans-serif;
 }
 /* imgbar big img */
-.t2:hover{
-    background-color: black;
-    color: white !important;
-    transition: all 500ms ease 0s;
+.t2:hover {
+  background-color: black;
+  color: white !important;
+  transition: all 500ms ease 0s;
 }
 .imgbar {
-        position: relative;
-      .swiper {
-        width: 100%;
-        height: 100%;
-      }
-      .swiper-slide {
-        text-align: center;
-        font-size: 18px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
+  position: relative;
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 
-      .swiper-slide img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-      }
-    }
-.imghover{
-    overflow: hidden;
-    position: relative;
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
 }
-.imghover img{
-    transition: all 600ms ease 0s;
+.imghover {
+  overflow: hidden;
+  position: relative;
 }
-.imghover:hover img{
-    transform: scale(1.1);
-}      
-
-.buy{
-width: 80px;
- opacity: 0;
- transform: translate(-50% , -100px);
- transition: all 600ms ease 0s;
- z-index: 2;
- 
- 
+.imghover img {
+  transition: all 600ms ease 0s;
 }
-.imghover:hover .buy{
-    opacity: 1;
-    transform:translate(-50% , -25px) !important;
+.imghover:hover img {
+  transform: scale(1.1);
 }
 
-.soli{
-        height: 100%;
-      }
-      .swiper {
-        width: 100%;
-        height: 450px;
-      }
-
-      .swiper-slide {
-        text-align: center;
-        font-size: 18px;
-        display:block;
-        justify-content: center;
-        align-items: center;
-      }
-
-      .swiper-slide img {
-        display: block;
-        align-items: center;
-      }
- /* Recommended for you & Explore the Stories */
-.box{
-  background-color:  rgb(247, 247, 247);
+.buy {
+  width: 80px;
+  opacity: 0;
+  transform: translate(-50%, -100px);
+  transition: all 600ms ease 0s;
+  z-index: 2;
+}
+.imghover:hover .buy {
+  opacity: 1;
+  transform: translate(-50%, -25px) !important;
 }
 
-.box img{
-    transition: all 600ms ease 0s;
+.soli {
+  height: 100%;
 }
-.box:hover img{
-    transform: scale(1.05);
+.swiper {
+  width: 100%;
+  height: 450px;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: block;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  align-items: center;
+}
+/* Recommended for you & Explore the Stories */
+.box {
+  background-color: rgb(247, 247, 247);
+}
+
+.box img {
+  transition: all 600ms ease 0s;
+}
+.box:hover img {
+  transform: scale(1.05);
 }
 /* gray paragraf */
-.graybox{
-   background-color:  rgb(247, 247, 247);
-    font-size: 12px;
+.graybox {
+  background-color: rgb(247, 247, 247);
+  font-size: 12px;
 }
 /* 5list sm & bootstrap */
-.graylist>div>ul>li:hover{
- text-decoration: underline;
- color: blue ;
- transition: all 300ms ease 0s;
+.graylist > div > ul > li:hover {
+  text-decoration: underline;
+  color: blue;
+  transition: all 300ms ease 0s;
 }
-.accordion-body>ul{
+.accordion-body > ul {
   font-size: 10px;
 }
-.graylist>div>ul>li{
-    font-size: 10px;
+.graylist > div > ul > li {
+  font-size: 10px;
 }
 /* End navbar */
-.pend{
-   font-size: 10px;
-}
-.navarend{
+.pend {
   font-size: 10px;
 }
-.stay{
+.navarend {
   font-size: 10px;
+}
+.stay {
+  font-size: 10px;
+}
+
+@media all and (max-width: 575px) {
+  .mininav {
+    background-color: white;
+  }
+  /* Samsung nav */
+  .navbar {
+    background-color: white;
+    height: 80px;
+  }
+  .ph1 {
+    top: 10%;
+    left: 50%;
+    transform: translatex(-50%);
+    width: 90%;
+    text-align: center;
+  }
+  .title {
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding-top: 15px;
+    font-size: 30px;
+  }
+}
+@media all and (min-width: 576px) and (max-width: 767px) {
+  .mininav {
+    background-color: white;
+  }
+  /* Samsung nav */
+  .navbar {
+    background-color: white;
+    height: 80px;
+  }
+
+  .ph1 {
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 80%;
+    text-align: left;
+  }
+  .title {
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding-top: 15px;
+    font-size: 10px;
+  }
+}
+@media all and (min-width: 768px) {
+  .mininav {
+    background-color: white;
+  }
+  /* Samsung nav */
+  .navbar {
+    background-color: rgba(255, 255, 255, 0.792);
+    height: 80px;
+  }
+  .ph1 {
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 45%;
+    text-align: left;
+  }
+  .title {
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 15px;
+  }
 }
